@@ -9,7 +9,7 @@
       "game": "pcg",
       "price": 1600,
       "high": 0,
-      "offers": 537,
+      "offers": 525,
       "image": "./images/card_104784.jpg",
       "image_src": "",
       "needs_image": true,
@@ -26,7 +26,7 @@
       "game": "pcg",
       "price": 5500,
       "high": 0,
-      "offers": 481,
+      "offers": 483,
       "image": "./images/card_618445.jpg",
       "image_src": "",
       "needs_image": true,
@@ -41,7 +41,7 @@
       "game": "pcg",
       "price": 22999,
       "high": 0,
-      "offers": 224,
+      "offers": 222,
       "image": "./images/card_135232.jpg",
       "image_src": "",
       "needs_image": true,
@@ -58,7 +58,7 @@
       "game": "pcg",
       "price": 6500,
       "high": 0,
-      "offers": 383,
+      "offers": 380,
       "image": "./images/card_618446.jpg",
       "image_src": "",
       "needs_image": true,
@@ -73,7 +73,7 @@
       "game": "pcg",
       "price": 2080,
       "high": 0,
-      "offers": 320,
+      "offers": 292,
       "image": "./images/card_518774.jpg",
       "image_src": "",
       "needs_image": true,
@@ -88,7 +88,7 @@
       "game": "pcg",
       "price": 6500,
       "high": 0,
-      "offers": 390,
+      "offers": 389,
       "image": "./images/card_618447.jpg",
       "image_src": "",
       "needs_image": true,
@@ -122,7 +122,7 @@
       "game": "pcg",
       "price": 3900,
       "high": 0,
-      "offers": 223,
+      "offers": 226,
       "image": "./images/card_332798.jpg",
       "image_src": "",
       "needs_image": true,
@@ -154,7 +154,7 @@
       "game": "pcg",
       "price": 3900,
       "high": 0,
-      "offers": 33,
+      "offers": 32,
       "image": "./images/card_708759.jpg",
       "image_src": "",
       "needs_image": true,
@@ -186,7 +186,7 @@
       "game": "pcg",
       "price": 1000,
       "high": 0,
-      "offers": 154,
+      "offers": 164,
       "image": "./images/card_705192.jpg",
       "image_src": "",
       "needs_image": true,
@@ -303,7 +303,7 @@
       "game": "pcg",
       "price": 13000,
       "high": 0,
-      "offers": 560,
+      "offers": 561,
       "image": "./images/card_730956.jpg",
       "image_src": "",
       "needs_image": true,
@@ -318,7 +318,7 @@
       "game": "pcg",
       "price": 65000,
       "high": 0,
-      "offers": 287,
+      "offers": 289,
       "image": "./images/card_737036.jpg",
       "image_src": "",
       "needs_image": true,
@@ -333,7 +333,7 @@
       "game": "pcg",
       "price": 39500,
       "high": 0,
-      "offers": 132,
+      "offers": 135,
       "image": "./images/card_408333.jpg",
       "image_src": "",
       "needs_image": true,
@@ -348,7 +348,7 @@
       "game": "pcg",
       "price": 1800,
       "high": 0,
-      "offers": 370,
+      "offers": 369,
       "image": "./images/card_128089.jpg",
       "image_src": "",
       "needs_image": true,
@@ -363,7 +363,7 @@
       "game": "pcg",
       "price": 24999,
       "high": 0,
-      "offers": 180,
+      "offers": 182,
       "image": "./images/card_105553.jpg",
       "image_src": "",
       "needs_image": true,
@@ -453,7 +453,7 @@
       "game": "pcg",
       "price": 49999,
       "high": 0,
-      "offers": 370,
+      "offers": 365,
       "image": "./images/card_704401.jpg",
       "image_src": "",
       "needs_image": true,
@@ -468,7 +468,7 @@
       "game": "pcg",
       "price": 8500,
       "high": 0,
-      "offers": 177,
+      "offers": 179,
       "image": "./images/card_103079.jpg",
       "image_src": "",
       "needs_image": true,
@@ -483,7 +483,7 @@
       "game": "pcg",
       "price": 28500,
       "high": 0,
-      "offers": 152,
+      "offers": 151,
       "image": "./images/card_132279.jpg",
       "image_src": "",
       "needs_image": true,
@@ -498,7 +498,7 @@
       "game": "pcg",
       "price": 40000,
       "high": 0,
-      "offers": 124,
+      "offers": 125,
       "image": "./images/card_128117.jpg",
       "image_src": "",
       "needs_image": true,
@@ -513,7 +513,7 @@
       "game": "pcg",
       "price": 4999,
       "high": 0,
-      "offers": 114,
+      "offers": 107,
       "image": "./images/card_105568.jpg",
       "image_src": "",
       "needs_image": true,
@@ -558,7 +558,7 @@
       "game": "pcg",
       "price": 65800,
       "high": 0,
-      "offers": 182,
+      "offers": 178,
       "image": "./images/card_704407.jpg",
       "image_src": "",
       "needs_image": true,
@@ -630,7 +630,7 @@
       "card_no": "MEP EN 024",
       "source_zh": "メガエボリューション「メガリザードンXex ウルトラプレミアムコレクション」",
       "game": "pcg",
-      "price": 17940,
+      "price": 17600,
       "high": 0,
       "offers": 0,
       "image": "./images/card_721966.jpg",
@@ -691,7 +691,7 @@
       "game": "pcg",
       "price": 45000,
       "high": 0,
-      "offers": 69,
+      "offers": 68,
       "image": "./images/card_568902.jpg",
       "image_src": "",
       "needs_image": true,
@@ -721,7 +721,7 @@
       "game": "pcg",
       "price": 45000,
       "high": 0,
-      "offers": 71,
+      "offers": 73,
       "image": "./images/card_164250.jpg",
       "image_src": "",
       "needs_image": true,
@@ -736,7 +736,7 @@
       "game": "pcg",
       "price": 18000,
       "high": 0,
-      "offers": 159,
+      "offers": 160,
       "image": "./images/card_128121.jpg",
       "image_src": "",
       "needs_image": true,
@@ -751,7 +751,7 @@
       "game": "pcg",
       "price": 2999,
       "high": 0,
-      "offers": 94,
+      "offers": 75,
       "image": "./images/card_455676.jpg",
       "image_src": "",
       "needs_image": true,
@@ -768,7 +768,7 @@
       "game": "pcg",
       "price": 2300,
       "high": 0,
-      "offers": 158,
+      "offers": 139,
       "image": "./images/card_469630.jpg",
       "image_src": "",
       "needs_image": true,
@@ -781,9 +781,9 @@
       "card_no": "M1L 091/063",
       "source_zh": "拡張パック「メガブレイブ」",
       "game": "pcg",
-      "price": 9898,
+      "price": 9999,
       "high": 0,
-      "offers": 395,
+      "offers": 398,
       "image": "./images/card_663637.jpg",
       "image_src": "",
       "needs_image": true,
@@ -813,7 +813,7 @@
       "game": "pcg",
       "price": 16500,
       "high": 0,
-      "offers": 129,
+      "offers": 130,
       "image": "./images/card_505956.jpg",
       "image_src": "",
       "needs_image": true,
@@ -828,7 +828,7 @@
       "game": "pcg",
       "price": 3900,
       "high": 0,
-      "offers": 182,
+      "offers": 180,
       "image": "./images/card_663636.jpg",
       "image_src": "",
       "needs_image": true,
@@ -841,9 +841,9 @@
       "card_no": "SM11b 068/049",
       "source_zh": "強化拡張パック「ドリームリーグ」",
       "game": "pcg",
-      "price": 26900,
+      "price": 26000,
       "high": 0,
-      "offers": 207,
+      "offers": 208,
       "image": "./images/card_91277.jpg",
       "image_src": "",
       "needs_image": true,
@@ -858,7 +858,7 @@
       "game": "pcg",
       "price": 3000,
       "high": 0,
-      "offers": 35,
+      "offers": 34,
       "image": "./images/card_505953.jpg",
       "image_src": "",
       "needs_image": true,
@@ -888,7 +888,7 @@
       "game": "pcg",
       "price": 150000,
       "high": 0,
-      "offers": 60,
+      "offers": 59,
       "image": "./images/card_123526.jpg",
       "image_src": "",
       "needs_image": true,
@@ -948,7 +948,7 @@
       "game": "pcg",
       "price": 27500,
       "high": 0,
-      "offers": 221,
+      "offers": 222,
       "image": "./images/card_120748.jpg",
       "image_src": "",
       "needs_image": true,
@@ -963,7 +963,7 @@
       "game": "pcg",
       "price": 4500,
       "high": 0,
-      "offers": 107,
+      "offers": 108,
       "image": "./images/card_164251.jpg",
       "image_src": "",
       "needs_image": true,
@@ -976,9 +976,9 @@
       "card_no": "SV9 125/100",
       "source_zh": "拡張パック「バトルパートナーズ」",
       "game": "pcg",
-      "price": 8000,
+      "price": 7000,
       "high": 0,
-      "offers": 94,
+      "offers": 97,
       "image": "./images/card_485655.jpg",
       "image_src": "",
       "needs_image": true,
@@ -995,7 +995,7 @@
       "game": "pcg",
       "price": 2299,
       "high": 0,
-      "offers": 187,
+      "offers": 185,
       "image": "./images/card_120745.jpg",
       "image_src": "",
       "needs_image": true,
@@ -1055,7 +1055,7 @@
       "game": "pcg",
       "price": 10500,
       "high": 0,
-      "offers": 341,
+      "offers": 339,
       "image": "./images/card_776365.jpg",
       "image_src": "",
       "needs_image": true,
@@ -1070,7 +1070,7 @@
       "game": "pcg",
       "price": 20800,
       "high": 0,
-      "offers": 90,
+      "offers": 93,
       "image": "./images/card_224087.jpg",
       "image_src": "",
       "needs_image": true,
@@ -1085,7 +1085,7 @@
       "game": "pcg",
       "price": 25500,
       "high": 0,
-      "offers": 146,
+      "offers": 144,
       "image": "./images/card_776371.jpg",
       "image_src": "",
       "needs_image": true,
@@ -1100,7 +1100,7 @@
       "game": "pcg",
       "price": 1000,
       "high": 0,
-      "offers": 68,
+      "offers": 67,
       "image": "./images/card_776349.jpg",
       "image_src": "",
       "needs_image": true,
@@ -1130,7 +1130,7 @@
       "game": "pcg",
       "price": 22500,
       "high": 0,
-      "offers": 387,
+      "offers": 386,
       "image": "./images/card_724996.jpg",
       "image_src": "",
       "needs_image": true,
@@ -1145,7 +1145,7 @@
       "game": "pcg",
       "price": 2300,
       "high": 0,
-      "offers": 135,
+      "offers": 137,
       "image": "./images/card_103073.jpg",
       "image_src": "",
       "needs_image": true,
@@ -1158,9 +1158,9 @@
       "card_no": "M1L 088/063",
       "source_zh": "拡張パック「メガブレイブ」",
       "game": "pcg",
-      "price": 4700,
+      "price": 4600,
       "high": 0,
-      "offers": 166,
+      "offers": 167,
       "image": "./images/card_657364.jpg",
       "image_src": "",
       "needs_image": true,
@@ -1190,7 +1190,7 @@
       "game": "pcg",
       "price": 36555,
       "high": 0,
-      "offers": 27,
+      "offers": 26,
       "image": "./images/card_538636.jpg",
       "image_src": "",
       "needs_image": true,
@@ -1205,7 +1205,7 @@
       "game": "pcg",
       "price": 33980,
       "high": 0,
-      "offers": 345,
+      "offers": 342,
       "image": "./images/card_455596.jpg",
       "image_src": "",
       "needs_image": true,
@@ -1220,7 +1220,7 @@
       "game": "pcg",
       "price": 9400,
       "high": 0,
-      "offers": 128,
+      "offers": 127,
       "image": "./images/card_98947.jpg",
       "image_src": "https://cdn.snkrdunk.com/upload_bg_removed/20251211074806-0.webp",
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/6b1fee86-9bb5-4fa5-8a96-37c1aab62e1f.webp"
@@ -1234,7 +1234,7 @@
       "game": "pcg",
       "price": 1000,
       "high": 0,
-      "offers": 38,
+      "offers": 37,
       "image": "./images/card_325092.jpg",
       "image_src": "",
       "needs_image": true,
@@ -1294,7 +1294,7 @@
       "game": "pcg",
       "price": 2980,
       "high": 0,
-      "offers": 68,
+      "offers": 67,
       "image": "./images/card_102412.jpg",
       "image_src": "",
       "needs_image": true,
@@ -1326,7 +1326,7 @@
       "game": "pcg",
       "price": 1000,
       "high": 0,
-      "offers": 96,
+      "offers": 95,
       "image": "./images/card_141148.jpg",
       "image_src": "",
       "needs_image": true,
@@ -1373,7 +1373,7 @@
       "game": "pcg",
       "price": 470000,
       "high": 0,
-      "offers": 37,
+      "offers": 38,
       "image": "./images/card_93017.jpg",
       "image_src": "",
       "needs_image": true,
@@ -1388,7 +1388,7 @@
       "game": "opcg",
       "price": 1000,
       "high": 0,
-      "offers": 103,
+      "offers": 104,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/3c97eca8-4689-4555-b529-06d6ac370367.webp"
     },
     "135438": {
@@ -1532,7 +1532,7 @@
       "game": "opcg",
       "price": 52000,
       "high": 0,
-      "offers": 95,
+      "offers": 94,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/1ac2135e-e8aa-423b-9014-b2d8d06af6f6.webp"
     },
     "515454": {
@@ -1616,7 +1616,7 @@
       "game": "pcg",
       "price": 7400,
       "high": 0,
-      "offers": 98,
+      "offers": 99,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/fbb14245-61b8-4f00-8fa8-d7d3a28f77ed.webp"
     },
     "128122": {
@@ -1834,7 +1834,7 @@
       "game": "pcg",
       "price": 1350,
       "high": 0,
-      "offers": 11,
+      "offers": 12,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/075142b9-ded0-4bc2-93ce-5e2121d0c85e.webp"
     },
     "164253": {
@@ -1968,7 +1968,7 @@
       "game": "pcg",
       "price": 2700,
       "high": 0,
-      "offers": 17,
+      "offers": 18,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/9c7e99a3-54b2-4d73-a46c-7ff9b907c7c2.webp"
     },
     "227637": {
@@ -2004,7 +2004,7 @@
       "game": "pcg",
       "price": 3000,
       "high": 0,
-      "offers": 54,
+      "offers": 55,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/6ea704ac-bf80-4767-ab4f-056413910a2d.webp"
     },
     "180178": {
@@ -2098,9 +2098,9 @@
       "card_no": "SV5M 095/071",
       "source_zh": "拡張パック「サイバージャッジ」",
       "game": "pcg",
-      "price": 1999,
+      "price": 1500,
       "high": 0,
-      "offers": 5,
+      "offers": 6,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/83326623-793a-4158-91ac-5a726d9fb6ff.webp"
     },
     "255643": {
@@ -2112,7 +2112,7 @@
       "game": "pcg",
       "price": 10500,
       "high": 0,
-      "offers": 66,
+      "offers": 63,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/f2eccdf6-e50f-40a4-9ea4-9c21ac01ac99.webp"
     },
     "283815": {
@@ -2230,7 +2230,7 @@
       "card_no": "SV6 127/101",
       "source_zh": "拡張パック「変幻の仮面」",
       "game": "pcg",
-      "price": 17940,
+      "price": 17600,
       "high": 0,
       "offers": 0,
       "image_cdn": "https://snkrdunk.com/apparels/246358/opengraph-image?1ac4f6c638b53964"
@@ -2244,7 +2244,7 @@
       "game": "pcg",
       "price": 26480,
       "high": 0,
-      "offers": 23,
+      "offers": 22,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/5dd77dad-d3f7-4fa7-9210-52b058137cf3.webp"
     },
     "382399": {
@@ -2256,7 +2256,7 @@
       "game": "pcg",
       "price": 16000,
       "high": 0,
-      "offers": 68,
+      "offers": 69,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/8c8fad2d-9e11-4e0f-ad63-20df9a72c868.webp"
     },
     "358116": {
@@ -2388,7 +2388,7 @@
       "game": "pcg",
       "price": 9600,
       "high": 0,
-      "offers": 205,
+      "offers": 187,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/8931e08d-f77b-4c33-b5a1-1e109819d36c.webp"
     },
     "458562": {
@@ -2412,7 +2412,7 @@
       "game": "pcg",
       "price": 6480,
       "high": 0,
-      "offers": 84,
+      "offers": 85,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/7199947f-2284-419e-afbf-53d62b176c88.webp"
     },
     "466510": {
@@ -2448,7 +2448,7 @@
       "game": "pcg",
       "price": 4500,
       "high": 0,
-      "offers": 114,
+      "offers": 115,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/9c08b29a-3fc8-4909-b600-232df2d98884.webp"
     },
     "416951": {
@@ -2484,7 +2484,7 @@
       "game": "pcg",
       "price": 4700,
       "high": 0,
-      "offers": 115,
+      "offers": 116,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/f312dd6a-1ea1-49b9-aea9-ed3289a90105.webp"
     },
     "469031": {
@@ -2616,7 +2616,7 @@
       "game": "pcg",
       "price": 25000,
       "high": 0,
-      "offers": 30,
+      "offers": 29,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/c4590d28-a957-4b41-b3ca-b5348d3b8f56.webp"
     },
     "546117": {
@@ -2642,7 +2642,7 @@
       "game": "opcg",
       "price": 7000,
       "high": 0,
-      "offers": 51,
+      "offers": 41,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/5bbdd7a8-d7c5-43db-8561-ae949aa70a1e.webp"
     },
     "505957": {
@@ -2714,7 +2714,7 @@
       "game": "pcg",
       "price": 13980,
       "high": 0,
-      "offers": 246,
+      "offers": 247,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/848e56fc-5647-43ef-84ce-90d34fffc7e9.webp"
     },
     "730961": {
@@ -2774,7 +2774,7 @@
       "game": "pcg",
       "price": 1500,
       "high": 0,
-      "offers": 123,
+      "offers": 122,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/b8b7f38a-6554-4657-b571-6b3e89e2cb9f.webp"
     },
     "730965": {
@@ -2798,7 +2798,7 @@
       "game": "pcg",
       "price": 1300,
       "high": 0,
-      "offers": 75,
+      "offers": 74,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/a46c27a1-7d1c-4249-a678-dad42f2c9067.webp"
     },
     "731021": {
@@ -2870,7 +2870,7 @@
       "game": "pcg",
       "price": 6000,
       "high": 0,
-      "offers": 181,
+      "offers": 180,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/9ba07a9a-ca76-4252-9df5-3a8e85ff5b4e.webp"
     },
     "753318": {
@@ -2918,7 +2918,7 @@
       "game": "pcg",
       "price": 1700,
       "high": 0,
-      "offers": 58,
+      "offers": 57,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/7a37bf23-d41d-4aba-86fb-a7c730a448a3.webp"
     },
     "753242": {
@@ -2930,7 +2930,7 @@
       "game": "pcg",
       "price": 5000,
       "high": 0,
-      "offers": 185,
+      "offers": 183,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/8820da28-6aa7-4913-8568-07160120fbee.webp"
     },
     "776368": {
@@ -2942,7 +2942,7 @@
       "game": "pcg",
       "price": 2295,
       "high": 0,
-      "offers": 108,
+      "offers": 109,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/a157e6a7-0e6e-434c-b84a-2a3f7305179d.webp"
     },
     "776366": {
@@ -3038,7 +3038,7 @@
       "game": "pcg",
       "price": 2800,
       "high": 0,
-      "offers": 101,
+      "offers": 99,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/31475ca6-5665-4554-af54-2fdd51e57ba9.webp"
     },
     "128100": {
@@ -3278,7 +3278,7 @@
       "game": "pcg",
       "price": 1800,
       "high": 0,
-      "offers": 13,
+      "offers": 12,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/b08a2f7a-2edd-4a43-ac21-e9e804843e43.webp"
     },
     "140301": {
@@ -3456,7 +3456,7 @@
       "card_no": "SV5K 084/071",
       "source_zh": "拡張パック「ワイルドフォース」",
       "game": "pcg",
-      "price": 17940,
+      "price": 17600,
       "high": 0,
       "offers": 0,
       "image_cdn": "https://snkrdunk.com/apparels/186430/opengraph-image?1ac4f6c638b53964"
@@ -3564,7 +3564,7 @@
       "card_no": "SV5M 089/071",
       "source_zh": "拡張パック「サイバージャッジ」",
       "game": "pcg",
-      "price": 17940,
+      "price": 17600,
       "high": 0,
       "offers": 0,
       "image_cdn": "https://snkrdunk.com/apparels/186451/opengraph-image?1ac4f6c638b53964"
@@ -4322,7 +4322,7 @@
       "game": "opcg",
       "price": 1000,
       "high": 0,
-      "offers": 15,
+      "offers": 14,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/558b3eab-e20e-4a03-b000-bef082c1d3f0.webp"
     },
     "505954": {
@@ -4356,7 +4356,7 @@
       "card_no": "SV9 123/100",
       "source_zh": "拡張パック「バトルパートナーズ」",
       "game": "pcg",
-      "price": 17940,
+      "price": 17600,
       "high": 0,
       "offers": 0,
       "image_cdn": "https://snkrdunk.com/apparels/505955/opengraph-image?1ac4f6c638b53964"
@@ -5000,7 +5000,7 @@
       "game": "pcg",
       "price": 2280,
       "high": 0,
-      "offers": 142,
+      "offers": 141,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/8d54251b-deb2-4e56-8a09-7e8bc5568069.webp"
     },
     "128099": {
@@ -5048,7 +5048,7 @@
       "game": "pcg",
       "price": 1100,
       "high": 0,
-      "offers": 89,
+      "offers": 88,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/ce5f90f5-6b70-4faa-8315-f8a3125bf272.webp"
     },
     "128086": {
@@ -5120,7 +5120,7 @@
       "game": "pcg",
       "price": 1000,
       "high": 0,
-      "offers": 81,
+      "offers": 80,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/11731c45-cda4-4da3-8620-1fc8f3984a1b.webp"
     },
     "128098": {
@@ -5132,7 +5132,7 @@
       "game": "pcg",
       "price": 1400,
       "high": 0,
-      "offers": 37,
+      "offers": 36,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/dbee291f-2a04-4d53-9c16-93a8694fd0af.webp"
     },
     "128092": {
@@ -5144,7 +5144,7 @@
       "game": "pcg",
       "price": 1000,
       "high": 0,
-      "offers": 33,
+      "offers": 34,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/ee0a3723-d0f9-4b01-9637-8632a1fdaa8e.webp"
     },
     "128093": {
@@ -5926,7 +5926,7 @@
       "game": "pcg",
       "price": 3500,
       "high": 0,
-      "offers": 50,
+      "offers": 51,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/31094cce-a9d2-44a2-ac86-b516c7162a05.webp"
     },
     "116069": {
@@ -5938,7 +5938,7 @@
       "game": "pcg",
       "price": 10000,
       "high": 0,
-      "offers": 175,
+      "offers": 171,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/da5411ff-8b1e-4a25-b83d-f85a9817f38c.webp"
     },
     "546106": {
@@ -6022,7 +6022,7 @@
       "game": "pcg",
       "price": 1500,
       "high": 0,
-      "offers": 14,
+      "offers": 13,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/c2b78be4-d1d4-4e81-9e0e-212b97545356.webp"
     },
     "535465": {
@@ -6106,7 +6106,7 @@
       "game": "pcg",
       "price": 1000,
       "high": 0,
-      "offers": 194,
+      "offers": 191,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/b05f1e57-3bc6-4a51-9cb5-afc99d6ad15b.webp"
     },
     "727387": {
@@ -6118,7 +6118,7 @@
       "game": "opcg",
       "price": 1000,
       "high": 0,
-      "offers": 223,
+      "offers": 224,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/5cac6f3b-0359-4d4e-a151-86f7521e6922.webp"
     },
     "730281": {
@@ -6248,8 +6248,8 @@
       "card_no": "",
       "source_zh": "",
       "game": "pcg",
-      "price": 11000,
-      "high": 11000,
+      "price": 292000,
+      "high": 292000,
       "offers": 0,
       "image_cdn": "https://cdn.snkrdunk.com/upload_bg_removed/bc8fef7e-383f-4d9d-bafe-8ed3ba3fa180.webp"
     },
@@ -6285,7 +6285,7 @@
       "source_zh": "擴充包「呪術廻戦」",
       "game": "pcg",
       "price": 6100,
-      "high": 0,
+      "high": 6100,
       "offers": 0,
       "image_cdn": "https://snkrdunk.com/apparels/252826/opengraph-image?1ac4f6c638b53964"
     },
@@ -6296,11 +6296,11 @@
       "card_no": "RC04-JP050",
       "source_zh": "レアリティコレクション クォーターセンチュリーエディション",
       "game": "pcg",
-      "price": 6900,
+      "price": 7000,
       "high": 0,
       "offers": 0,
       "image_cdn": "https://snkrdunk.com/apparels/113996/opengraph-image?1ac4f6c638b53964"
     }
   },
-  "updated": "2026-12-31T22:00:08.985304"
+  "updated": "2027-01-01T02:37:55.079082"
 }
